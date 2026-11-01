@@ -50,6 +50,18 @@ IoTbase boards serve as the carrier for the **IoTextra** mezzanine series (47x56
 
 ---
 
+## Software Support
+
+IoTbase boards work with three software paths:
+
+- **[IoTflow](https://github.com/makethingshappy/IoTflow)** — MicroPython firmware, MQTT and Node-RED automation
+- **[MTH for Tasmota](https://github.com/makethingshappy/IoThome)** (formerly IoThome) — Tasmota templates and Berry drivers for ESP32-based SoMs
+- **[MTH for ESPHome](https://github.com/makethingshappy/MTH-for-ESPHome)** — ready-to-flash ESPHome configurations for ESP32-based SoMs
+
+Which carrier boards, SoMs and IoTextra modules are supported by which software is shown in the [compatibility tables](https://github.com/makethingshappy#readme).
+
+---
+
 ## Getting Started
 
 - Choose your carrier board based on your preferred SoM (PICO, Nano, or Feather).

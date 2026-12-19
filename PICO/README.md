@@ -8,7 +8,7 @@
 > Part of the IoTbase series · compatible with IoTextra mezzanine modules · Make Things Happy!
 <!-- OVERVIEW_END -->
 
-![software](3-logo.svg)
+![software](6-logo.svg)
 
 ## SKU
 
